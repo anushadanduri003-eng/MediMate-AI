@@ -16,8 +16,6 @@ AI Health Copilot provides a user-friendly platform that combines AI assistance 
 
 ## ✨ Key Features
 
-* ## ✨ Key Features
-
 - 🔐 **Secure Accounts:** Register and sign in to securely access personal health records.
 
 - 📄 **Medical Report Analysis:** Upload PDF or image reports, extract text using OCR, and get AI-generated summaries.
