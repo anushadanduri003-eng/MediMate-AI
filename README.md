@@ -28,21 +28,19 @@ AI Health Copilot provides a user-friendly platform that combines AI assistance 
 
 Update this section according to the technologies actually used in the project.
 
-* Frontend: [Add actual framework or technology]
-* Backend: [Add actual backend technology, if any]
-* AI Integration: [Add actual AI model or API]
-* Computer Vision: [Add actual library, if used]
-* Database: [Add actual database, if used]
-* Deployment: [Add your hosting platform]
-
+.Frontend: React 19, TypeScript, Vite, and Tailwind CSS
+.Backend: Python Flask REST API with SQLAlchemy
+.AI Integration: Google Gemini API (google-genai)
+.Computer Vision: Tesseract OCR (pytesseract); pypdf for PDF text extraction
+.Database: SQLite for local development; MySQL supported for deployment
+.Deployment: Netlify for the frontend; backend hosting platform not specified
 ## 🚀 Live Demo
 
 **Website:** [Add your deployed website URL]
 
 ## 📂 GitHub Repository
 
-**Source Code:** [Add your public GitHub repository URL]
-
+**Source Code:** 
 ## ⚙️ Installation and Setup
 
 1. Clone this repository:
@@ -76,7 +74,9 @@ Refer to the project's configuration files for the exact installation and execut
 Team Members:
 
 * D. Anusha
-* [Add remaining team members]
+* Shanmukh
+* E.Pavan
+* N. Dharani
 
 ## 🔮 Future Enhancements
 
