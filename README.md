@@ -6,13 +6,11 @@ AI Health Copilot is an AI-powered healthcare assistance platform designed to ma
 
 ## 🎯 Problem Statement
 
-Many people lack easy access to personalized health guidance, proper exercise instructions, and timely support for identifying when professional medical attention may be needed. Healthcare professionals can also spend significant time reviewing routine exercise activities.
-
-Our solution aims to support users with AI-assisted health information, exercise guidance, and movement analysis while helping healthcare professionals review cases that may require further attention.
+Develop an AI-powered Personal Health Copilot that helps individuals understand, organize, and manage their healthcare journey through intelligent analysis of medical records, prescriptions, and diagnostic reports. The system uses OCR to extract medical information and AI to generate simple health summaries, explain abnormal values, and track health changes over time. It provides a unified health profile, secure medical record management, and multilingual support, including English and Telugu. It also helps individuals prepare for doctor consultations by providing meaningful health insights and organized medical history.
 
 ## 💡 Proposed Solution
 
-AI Health Copilot provides a user-friendly platform that combines AI assistance and healthcare-focused features to support health awareness, exercise guidance, and movement monitoring.
+Our solution aims to support users with AI-assisted health information, exercise guidance, and movement analysis while helping healthcare professionals review cases that may require further attention.
 
 ## ✨ Key Features
 
@@ -47,7 +45,8 @@ Update this section according to the technologies actually used in the project.
 .Deployment: Netlify for the frontend; backend hosting platform not specified
 ## 🚀 Live Demo
 
-**Website:** [Add your deployed website URL]
+**Website:**
+https://curious-brioche-d268c6.netlify.app
 
 ## 📂 GitHub Repository
 
@@ -87,7 +86,7 @@ Team Members:
 * D. Anusha
 * Shanmukh
 * E.Pavan
-* N. Dharani
+* N.Dharani
 * T.Nayana
 
 ## 🔮 Future Enhancements
