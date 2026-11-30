@@ -16,13 +16,26 @@ AI Health Copilot provides a user-friendly platform that combines AI assistance 
 
 ## ✨ Key Features
 
-* 🤖 AI-powered health assistance and guidance
-* 🏃 Exercise and posture monitoring (if implemented)
-* 📹 Video-based movement analysis (if implemented)
-* 🩺 Healthcare professional review for flagged cases (if implemented)
-* 👤 Personalized user experience
-* 🌐 Responsive web interface
-* 🔐 User authentication and privacy controls (if implemented)
+* ## ✨ Key Features
+
+- 🔐 **Secure Accounts:** Register and sign in to securely access personal health records.
+
+- 📄 **Medical Report Analysis:** Upload PDF or image reports, extract text using OCR, and get AI-generated summaries.
+
+- 🗂️ **Organized Health Records:** View medical reports, test results, and medication details in one place.
+
+- 📊 **Report Comparison:** Compare lab results over time to track health changes.
+
+- 📈 **Health Dashboard & Timeline:** View a summary of health information and track medical report history.
+
+- 🤖 **AI Health Assistant:** Ask questions about medical reports and understand complex medical terms with AI assistance.
+
+- 🩺 **Doctor-Visit Preparation:** Generate a brief of important health information and questions to discuss with a healthcare professional.
+
+- 🌐 **English and Telugu Support:** View medical summaries and health-related content in either English or Telugu.
+
+- 🔒 **Health Profile & Privacy Controls:** Manage personal profile details, account settings, and security preferences securely.🤖 AI-powered health assistance and guidance
+
 
 ## 🛠️ Technology Stack
 
@@ -77,6 +90,7 @@ Team Members:
 * Shanmukh
 * E.Pavan
 * N. Dharani
+* T.Nayana
 
 ## 🔮 Future Enhancements
 
